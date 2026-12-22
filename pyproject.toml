@@ -9,7 +9,7 @@ dependencies = [
     "unblend==1.0.0",
     "datasets>=3.0",
     "pydantic",
-    "transformers==5.22.1",
+    "transformers==5.25.0",
     "silero-vad",
     "jiwer",
     "alt-eval==1.0.0",
